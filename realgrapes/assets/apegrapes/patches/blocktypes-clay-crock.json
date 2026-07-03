@@ -1,0 +1,18 @@
+[
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/attributes/labelNames/-",
+	"value": "redgrapes",
+	"file": "game:blocktypes/clay/fired/crock.json",
+	"side": "server"
+},
+{
+	"enabled": true,
+	"op": "addmerge",
+	"path": "/attributes/labelNames/-",
+	"value": "greengrapes",
+	"file": "game:blocktypes/clay/fired/crock.json",
+	"side": "server"
+},
+]
